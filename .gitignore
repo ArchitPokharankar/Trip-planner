@@ -5,6 +5,12 @@
 /.pnp
 .pnp.js
 
+node_modules/
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+
 # testing
 /coverage
 
