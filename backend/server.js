@@ -37,7 +37,7 @@ app.post("/api/gemini", async (req, res) => {
   try {
     const { prompt } = req.body;
     const response = await axios.post(
-      "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent",
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
       { contents: [{ parts: [{ text: prompt }] }] },
       {
         headers: {
@@ -95,7 +95,7 @@ app.post("/api/generate-trip", async (req, res) => {
     `;
 
     const response = await axios.post(
-      "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent",
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
       {
         contents: [{ parts: [{ text: prompt }] }],
         generationConfig: { responseMimeType: "application/json" },
@@ -157,7 +157,7 @@ Only output JSON with those keys. Do not include any explanation outside JSON.
     ];
 
     const response = await axios.post(
-      "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent",
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
       { contents, generationConfig: { responseMimeType: "application/json" } },
       {
         headers: {
@@ -296,7 +296,7 @@ app.post("/api/generate-packing-list", async (req, res) => {
     `;
 
     const response = await axios.post(
-      "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent",
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
       {
         contents: [{ parts: [{ text: prompt }] }],
         generationConfig: { responseMimeType: "application/json" },
